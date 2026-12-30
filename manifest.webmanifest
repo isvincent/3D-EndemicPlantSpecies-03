@@ -1,24 +1,28 @@
 {
-  "id": "./",
-  "name": "從熱帶到寒帶的植物特有種",
-  "short_name": "臺灣特有植物",
-  "description": "從海岸走到玉山頂的 3D 互動教育網站，認識十二種臺灣特有植物的生態意義與保育行動。",
-  "lang": "zh-TW",
+  "id": "./index.html",
+  "name": "山嶼植境｜從熱帶到寒帶的植物特有種",
+  "short_name": "山嶼植境",
+  "description": "在可旋轉的 3D 島嶼，從熱帶河谷走到高山寒原，認識十五種臺灣特有植物的生態意義與保育行動。",
+  "lang": "zh-Hant-TW",
+  "dir": "ltr",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
   "orientation": "any",
-  "background_color": "#0d2622",
-  "theme_color": "#12312b",
+  "background_color": "#c7e8eb",
+  "theme_color": "#124d42",
   "categories": ["education"],
   "icons": [
-    { "src": "assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
-    { "src": "assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
-    { "src": "assets/icons/icon-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+    { "src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icon-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "screenshots": [
+    { "src": "assets/cover.jpg", "sizes": "1280x720", "type": "image/jpeg", "form_factor": "wide", "label": "山嶼全景" },
+    { "src": "assets/mobile.jpg", "sizes": "780x1688", "type": "image/jpeg", "form_factor": "narrow", "label": "手機版首頁" }
   ],
   "shortcuts": [
-    { "name": "熱帶低地", "url": "./index.html#tropical" },
-    { "name": "雲霧森林", "url": "./index.html#cloudforest" },
-    { "name": "高山寒原", "url": "./index.html#alpine" }
+    { "name": "熱帶河谷", "url": "./index.html#station-1" },
+    { "name": "高山寒原", "url": "./index.html#station-5" }
   ]
 }
